@@ -1,13 +1,28 @@
 {
   "name": "dervi",
   "displayName": "Dervi",
-  "version": "1.2.0",
-  "description": "Find food and groceries on Dervi in Dera Ghazi Khan, Pakistan, fill your Dervi cart, see the exact bill, place the order yourself with one tap in the Dervi app or on Dervi's own page, and follow your orders.",
-  "author": { "name": "Dervi (Gsm Player Pvt Ltd)", "email": "info@dervi.pk", "url": "https://dervi.pk/" },
+  "version": "1.2.1",
+  "description": "Find food and groceries on Dervi in Dera Ghazi Khan, Pakistan, fill your Dervi cart, see the exact bill, place the order yourself with one tap in the Dervi app or on Dervi's own page, and follow your orders. Optional Dervi AI Agent repeat orders spend only within limits you set: you approve each repeat order once in Dervi with your own maximum per order (at most Rs 10,000); it places at most one order at each scheduled time (every 1 to 30 days), skips any order above your maximum, and you can pause or cancel any time.",
+  "author": {
+    "name": "Dervi (Gsm Player Pvt Ltd)",
+    "email": "info@dervi.pk",
+    "url": "https://dervi.pk/"
+  },
   "homepage": "https://mcp.dervi.pk/claude",
   "license": "MIT",
-  "keywords": ["food delivery", "grocery delivery", "restaurants", "groceries", "cart", "order tracking", "cash on delivery", "Dera Ghazi Khan", "Pakistan", "Dervi Mart"],
-  "icon": "./assets/icon.png",
+  "keywords": [
+    "food delivery",
+    "grocery delivery",
+    "restaurants",
+    "groceries",
+    "cart",
+    "order tracking",
+    "cash on delivery",
+    "Dera Ghazi Khan",
+    "Pakistan",
+    "Dervi Mart"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mcp.dervi.pk/claude",
   "supportUrl": "https://dervi.pk/contact-us/",
   "privacyPolicyUrl": "https://dervi.pk/privacy-policy/",

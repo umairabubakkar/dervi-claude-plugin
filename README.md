@@ -1,6 +1,6 @@
 # Dervi
 
-![Dervi](assets/icon.png)
+![Dervi](.claude-plugin/icon.png)
 
 Order food and groceries from [Dervi](https://dervi.pk/) in Dera Ghazi Khan, Pakistan, from a conversation with Claude. Search restaurants, dishes and Dervi Mart products, fill your Dervi cart, see the exact bill, and follow your orders. You can write in English, Urdu or Roman Urdu.
 
@@ -25,6 +25,15 @@ It contains no programs, scripts or hooks, and it runs nothing on your computer.
 You need a Dervi account with a Pakistani mobile number and a saved delivery address in Dera Ghazi Khan. Payment is from your Dervi Wallet when it covers the total, otherwise cash on delivery. Tobacco, nicotine, alcohol, medicines, weapons, fireworks and adult products are not available.
 
 Help: https://mcp.dervi.pk/claude and https://dervi.pk/contact-us/ (info@dervi.pk).
+
+## Spending limits of Dervi AI Agent orders
+
+Dervi AI Agent orders are optional repeat orders (for example 1 litre of milk every day at 9 AM). After you approve one, Dervi places each order at its time without asking again, so every one has a ceiling you choose:
+
+- **Per order:** you set a maximum total when you approve it in the Dervi app or on Dervi's page (Dervi suggests the estimate plus 20%). The highest maximum allowed is **Rs 10,000 per order**. If the bill on the day is above your maximum, that order is skipped and you are told; it is never placed.
+- **Per period:** at most **one order at each scheduled time**, every 1 to 30 days, as you chose. A missed time is skipped, never made up later. You can have at most 10 AI Agent orders.
+- **How it is paid:** cash on delivery (you pay the rider at the door) or AI Agent Money, a separate balance you fill yourself from Dervi Money, at most **Rs 50,000**. An order is only paid from it when the balance covers it; it is never topped up by itself and nothing is charged to a card.
+- **Control:** every order placed or skipped is sent to you as a notification. Pause, change or cancel any time in the Dervi app; a change needs your approval again. Claude only makes a draft: nothing is ordered until you approve it yourself in Dervi.
 
 ## Tools of the connector
 
