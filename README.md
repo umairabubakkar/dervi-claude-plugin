@@ -7,7 +7,7 @@ Order food and groceries from [Dervi](https://dervi.pk/) in Dera Ghazi Khan, Pak
 This plugin contains:
 
 - the **Dervi connector**: Dervi's remote MCP server at `https://mcp.dervi.pk/claude/mcp`, run by Gsm Player Pvt Ltd, the company behind Dervi;
-- the **order-with-dervi** skill, which tells Claude the order of the steps: search, cart, bill, checkout link, tracking.
+- the **order-with-dervi** skill, which tells Claude the order of the steps: search, cart, bill, approval in the Dervi app (or the checkout link), tracking, Dervi AI Agent orders.
 
 It contains no programs, scripts or hooks, and it runs nothing on your computer.
 
@@ -20,7 +20,7 @@ It contains no programs, scripts or hooks, and it runs nothing on your computer.
    - "Mera Dervi cart dikhao aur bill batao."
    - "Where is my last Dervi order?"
 3. Searching works without an account. When Claude needs your cart, bill or orders it shows a **Connect** button. Sign in on Dervi's page (mcp.dervi.pk) with your Dervi mobile number and the code Dervi sends you by SMS or WhatsApp. Never type the code in the chat.
-4. Claude shows you the whole bill and gives you a link to Dervi's checkout page. **You** check the bill and press **Place order** there. No tool places an order or takes a payment.
+4. Claude shows you the whole bill and sends it to the Dervi app on your phone. **You** check it there and tap **Approve and place order** (or Decline). Without the app, Claude gives you a link to Dervi's checkout page, where you press **Place order**. No tool places an order or takes a payment.
 
 You need a Dervi account with a Pakistani mobile number and a saved delivery address in Dera Ghazi Khan. Payment is from your Dervi Wallet when it covers the total, otherwise cash on delivery. Tobacco, nicotine, alcohol, medicines, weapons, fireworks and adult products are not available.
 
@@ -44,9 +44,13 @@ Help: https://mcp.dervi.pk/claude and https://dervi.pk/contact-us/ (info@dervi.p
 | `get_wallet_balance` | Your Dervi Wallet balance | read (account) |
 | `preview_order` | The exact bill; orders nothing | read (account) |
 | `create_checkout_link` | A link to Dervi's page where you place the order yourself, valid at most 10 minutes | creates a link (account) |
+| `create_order_approval` | Sends the bill to the Dervi app on your phone, where you place the order with one tap or decline it; orders nothing itself | creates a request (account) |
+| `get_order_approval` | Whether you approved the order in the Dervi app, and its order number | read (account) |
 | `get_orders` | Your recent orders | read (account) |
 | `track_order` | Status of one of your orders | read (account) |
 | `reorder` | Put the items of an earlier order back in the cart; orders nothing | change (account) |
+| `create_routine_draft` | Sets up your Dervi AI Agent to place an order on a schedule: a draft and a link to start it once in Dervi; orders nothing, takes no payment, cart unchanged | creates a draft (account) |
+| `get_routines` | The orders your Dervi AI Agent places: schedule, next order, payment, last result | read (account) |
 
 ## Data and privacy
 

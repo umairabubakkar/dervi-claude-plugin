@@ -1,9 +1,9 @@
 {
   "name": "dervi",
   "displayName": "Dervi",
-  "version": "1.0.0",
-  "description": "Find food and groceries on Dervi in Dera Ghazi Khan, Pakistan, fill your Dervi cart, see the exact bill, place the order yourself on Dervi's own page, and follow your orders.",
-  "author": { "name": "Gsm Player Pvt Ltd", "email": "info@dervi.pk", "url": "https://dervi.pk/" },
+  "version": "1.2.0",
+  "description": "Find food and groceries on Dervi in Dera Ghazi Khan, Pakistan, fill your Dervi cart, see the exact bill, place the order yourself with one tap in the Dervi app or on Dervi's own page, and follow your orders.",
+  "author": { "name": "Dervi (Gsm Player Pvt Ltd)", "email": "info@dervi.pk", "url": "https://dervi.pk/" },
   "homepage": "https://mcp.dervi.pk/claude",
   "license": "MIT",
   "keywords": ["food delivery", "grocery delivery", "restaurants", "groceries", "cart", "order tracking", "cash on delivery", "Dera Ghazi Khan", "Pakistan", "Dervi Mart"],
